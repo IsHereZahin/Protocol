@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+.markdown-content h2 {
+    @apply text-lg font-bold mt-12 mb-2 text-gray-800 dark:text-gray-300;
+}
+
+.markdown-content h3 {
+    @apply text-lg font-bold mt-8 mb-2 text-gray-800 dark:text-gray-300;
+}
+
+.markdown-content p {
+    @apply mb-8 leading-relaxed text-gray-800 dark:text-gray-300;
+}
+
+.markdown-content a {
+    @apply font-semibold text-emerald-600 no-underline hover:underline hover:text-emerald-700;
+}
