@@ -1,7 +1,12 @@
+import ContentDisplay from "@/components/ContentDisplay";
+import { getDocuments } from "@/lib/doc";
+import { getDocumentsByCategory } from "@/utils/doc-util";
+
 export default function CategoryPage({ params: { name } }) {
+    const docs = getDocuments();
+    const matchedDocs = getDocumentsByCategory(docs, name);
+
     return (
-        <div>
-            <h1>{name}</h1>
-        </div>
+        <ContentDisplay id={matchedDocs[0].id} />
     )
 }
